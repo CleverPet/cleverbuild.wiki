@@ -4,7 +4,7 @@ Welcome to the clevertools wiki!
 
 clevertools is a *public* github project!!
 
-clevertools is a set of helper scripts that (hopefully!) helps you build and deploy software!!
+clevertools is a set of simple helper scripts that (hopefully!) helps you build and deploy software!!
 
 # Install
 
