@@ -30,14 +30,14 @@ there are two (2) main clevertools actions/concepts:
 1. cleverbuild
 2. cleverscripts
 
-cleverbuild:
+/usr/bin/cleverbuild:
 
 1. runs the project's cleverbuild script in a isolated sandbox, with the next monotonically increasing cleverbuild number, to try to build a new build and
 2. if success then tags git repo with the cleverbuild number
 
-cleverscript(s):
+/usr/bin/cleverscript:
 
-1. runs a project's cleverscript script in a isolated sandbox against existing cleverbuild tag and
+1. runs a project cleverscript script in a isolated sandbox against existing cleverbuild tag and
 2. there is no 2
 
 cleverbuild creates a new git tag; cleverscripts do not
