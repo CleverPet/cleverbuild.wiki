@@ -1,7 +1,59 @@
+# clevertools
+
 Welcome to the clevertools wiki!
 
 # Install
 
 <pre>
-sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
+% sudo pip install git@github.com:CleverPet/clevertools.git
 </pre>
+
+# Concept
+
+4. helper scripts to help you build and run software
+1. a monotonically increasing cleverbuild number (increases on successful builds)
+2. a single non-idempotent per-project "cleverbuild" script that results in new git tags
+3. multiple idempotent per-project "cleverscript" scripts that "do interesting things"
+
+# Overview
+
+there are two (2) actions:
+
+1. cleverbuild
+2. cleverscripts
+
+cleverbuild:
+
+1. runs .cleverbuild in a isolated sandbox, with the next monotonically increasing cleverbuild number, to build a new build and
+2. if success then tags git repo with the cleverbuild number
+
+cleverscript(s):executed
+
+1. runs a .cleverscript script in a isolated sandbox against existing cleverbuild tag and
+2. there is no 2
+
+cleverbuild creates a new git tag; cleverscripts do not
+
+cleverbuild is not idempotent (wrt the git repo); cleverscripts are idempotent (wrt the git repo)
+
+there is only one (1) cleverbuild script; there are multiple cleverscripts (as many as u need to do whatever u need for your project)
+
+be conservative when running cleverbuild; be liberal when running cleverscripts
+
+# Tips
+
+clevertools bash scripts should be "fail fast", e.g., use
+
+<pre>
+#!/bin/sh -e
+</pre>
+
+-e means "fail fast"
+
+better yet, use -ex, e.g.,
+
+<pre>
+#!/bin/sh -ex
+</pre>
+
+-x means print commands as they are run
