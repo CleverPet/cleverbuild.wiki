@@ -4,7 +4,7 @@ Welcome to the clevertools wiki!
 
 clevertools is a *public* github project!!
 
-clevertools is a set of simple helper scripts that (hopefully!) helps you build and deploy software!!
+clevertools is a set of simple helper scripts that (hopefully!) helps you build and deploy your projects!!
 
 # Install
 
@@ -16,12 +16,12 @@ linux and macos:
 
 # Concept
 
-1. helper scripts to help you build and deploy software (whatever that means!)
+1. helper scripts to help you build and deploy your projects (whatever that means!)
 2. a monotonically increasing cleverbuild number (CLEVERBUILD_NUMBER environment variable, increases on successful builds), persisted in the target git project as a git tag, e.g., "cleverbuild-5"
-3. a single per-project non-idempotent "cleverbuild" script (optional) that primarily results in new git tags to help you build (and manage) software
-4. multiple per-project idempotent "cleverscript" scripts (optional) that do "interesting things" to help you deploy (and manage) software
-5. .cleverbuild scripts act as documentation on how to build your software
-6. .cleverscript scripts act as documentation on how to deploy your software
+3. a single per-project non-idempotent "cleverbuild" script (optional) that primarily results in new git tags to help you build (and manage) your project
+4. multiple per-project idempotent "cleverscript" scripts (optional) that do "interesting things" to help you deploy (and manage) your projects
+5. .cleverbuild scripts act as documentation on how to build your projects
+6. .cleverscript scripts act as documentation on how to deploy your projects
 
 # Overview
 
