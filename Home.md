@@ -17,7 +17,7 @@ Welcome to the clevertools wiki!
 
 # Overview
 
-there are two (2) actions:
+there are two (2) clevertools actions:
 
 1. cleverbuild
 2. cleverscripts
