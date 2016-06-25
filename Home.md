@@ -6,6 +6,8 @@ clevertools is a *public* github project!!
 
 # Install
 
+linux and macos:
+
 <pre>
 % sudo pip install git@github.com:CleverPet/clevertools.git
 </pre>
