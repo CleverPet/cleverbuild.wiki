@@ -38,7 +38,7 @@ cleverbuild is not idempotent (wrt the git repo); cleverscripts are idempotent (
 
 there is only one (1) cleverbuild script; there are multiple cleverscripts (as many as u need to do whatever u need that makes sense for your project)
 
-be conservative when running cleverbuild; be liberal when running cleverscripts
+be conservative when running cleverbuild (because it creates new git tags); be liberal when running cleverscripts (because they do not create new git tags)
 
 # Tips
 
