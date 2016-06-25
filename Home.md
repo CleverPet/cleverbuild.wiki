@@ -10,7 +10,7 @@ Welcome to the clevertools wiki!
 
 # Concept
 
-4. helper scripts to help you build and run software
+4. helper scripts to help you build and deploy software
 1. a monotonically increasing cleverbuild number (increases on successful builds)
 2. a single non-idempotent per-project "cleverbuild" script that results in new git tags
 3. multiple idempotent per-project "cleverscript" scripts that "do interesting things"
