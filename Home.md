@@ -14,8 +14,8 @@ Welcome to the clevertools wiki!
 2. a monotonically increasing cleverbuild number (increases on successful builds), persisted in the git project as a tag, e.g., "cleverbuild-5"
 3. a single per-project non-idempotent "cleverbuild" script that primarily results in new git tags to help you build (and manage) software
 4. multiple per-project idempotent "cleverscript" scripts that "do interesting things" to help you deploy (and manage) software
-5. .cleverbuild scripts can act as documentation on how to build your software
-6. .cleverscript scripts can act as documentation on how to deploy your software
+5. .cleverbuild scripts act as documentation on how to build your software
+6. .cleverscript scripts act as documentation on how to deploy your software
 
 # Overview
 
