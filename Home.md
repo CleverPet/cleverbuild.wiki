@@ -27,8 +27,8 @@ linux and macos:
 
 there are two (2) main clevertools actions:
 
-1. cleverbuild
-2. cleverscripts
+1. a single cleverbuild
+2. multiple cleverscripts
 
 cleverbuild:
 
