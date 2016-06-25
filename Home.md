@@ -20,8 +20,8 @@ linux and macos:
 2. a monotonically increasing cleverbuild number (CLEVERBUILD_NUMBER environment variable, increases on successful builds), persisted in the target git project as a git tag, e.g., "cleverbuild-5"
 3. a single per-project non-idempotent "cleverbuild" script (optional) that primarily results in new git tags to help you build (and manage) your project
 4. multiple per-project idempotent "cleverscript" scripts (optional) that do "interesting things" to help you deploy (and manage) your projects
-5. .cleverbuild scripts act as documentation on how to build your projects
-6. .cleverscript scripts act as documentation on how to deploy your projects
+5. cleverbuild scripts act as documentation on how to build your projects
+6. cleverscript scripts act as documentation on how to deploy your projects
 
 # Overview
 
@@ -32,12 +32,12 @@ there are two (2) main clevertools actions/concepts:
 
 cleverbuild:
 
-1. runs the project's .cleverbuild script in a isolated sandbox, with the next monotonically increasing cleverbuild number, to try to build a new build and
+1. runs the project's cleverbuild script in a isolated sandbox, with the next monotonically increasing cleverbuild number, to try to build a new build and
 2. if success then tags git repo with the cleverbuild number
 
 cleverscript(s):
 
-1. runs a project's .cleverscript script in a isolated sandbox against existing cleverbuild tag and
+1. runs a project's cleverscript script in a isolated sandbox against existing cleverbuild tag and
 2. there is no 2
 
 cleverbuild creates a new git tag; cleverscripts do not
