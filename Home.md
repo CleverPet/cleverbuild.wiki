@@ -36,7 +36,7 @@ cleverbuild creates a new git tag; cleverscripts do not
 
 cleverbuild is not idempotent (wrt the git repo); cleverscripts are idempotent (wrt the git repo)
 
-there is only one (1) cleverbuild script; there are multiple cleverscripts (as many as u need to do whatever u need for your project)
+there is only one (1) cleverbuild script; there are multiple cleverscripts (as many as u need to do whatever u need that makes sense for your project)
 
 be conservative when running cleverbuild; be liberal when running cleverscripts
 
