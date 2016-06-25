@@ -24,7 +24,7 @@ there are two (2) actions:
 
 cleverbuild:
 
-1. runs .cleverbuild in a isolated sandbox, with the next monotonically increasing cleverbuild number, to build a new build and
+1. runs .cleverbuild in a isolated sandbox, with the next monotonically increasing cleverbuild number, to try to build a new build and
 2. if success then tags git repo with the cleverbuild number
 
 cleverscript(s):
