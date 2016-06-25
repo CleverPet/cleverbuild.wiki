@@ -25,7 +25,7 @@ linux and macos:
 
 # Overview
 
-there are two (2) main clevertools actions:
+there are two (2) main clevertools actions/concepts:
 
 1. cleverbuild
 2. cleverscripts
