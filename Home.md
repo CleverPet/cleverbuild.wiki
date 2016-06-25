@@ -2,6 +2,8 @@
 
 Welcome to the clevertools wiki!
 
+clevertools is a *public* github project!!
+
 # Install
 
 <pre>
