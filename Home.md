@@ -27,7 +27,7 @@ cleverbuild:
 1. runs .cleverbuild in a isolated sandbox, with the next monotonically increasing cleverbuild number, to build a new build and
 2. if success then tags git repo with the cleverbuild number
 
-cleverscript(s):executed
+cleverscript(s):
 
 1. runs a .cleverscript script in a isolated sandbox against existing cleverbuild tag and
 2. there is no 2
