@@ -68,7 +68,7 @@ better yet, use -ex, e.g.,
 
 # Appendix
 
-things I didn't like about building software w/jenkins
+things I didn't like (never liked) about building software w/jenkins
 
 1. jenkins kept track of "failed" builds (and incremented build number on failed builds too).. this is understandable on jenkins part as jenkins is primarily a unit test runner and u do want to keep track of failed unit tests
 2. because jenkins kept track of build number then that meant that the jenkins install was "sacred", i.e., that it needed to be managed in case of disaster (e.g., backup/restore)
