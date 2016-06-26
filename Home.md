@@ -77,3 +77,5 @@ things I didn't like (never liked) about building software w/jenkins
 
 1. branches, e.g., "cleverbuild hotfix1"
 2. self hosted clevertools, i.e., clevertools uses clevertools
+3. automatically create rough draft release notes?
+4. if cleverbuild and no diff then run cleverscript?
