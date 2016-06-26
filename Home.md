@@ -12,7 +12,7 @@ clevertools is a set of helper scripts that (hopefully!) helps you build and dep
 
 # Install
 
-linux and macos:
+linux and mac:
 
 <pre>
 sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
