@@ -15,7 +15,7 @@ clevertools is a set of helper scripts that (hopefully!) helps you build and dep
 linux and macos:
 
 <pre>
-% sudo pip install git@github.com:CleverPet/clevertools.git
+sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
 </pre>
 
 # Concept
