@@ -79,3 +79,4 @@ things I didn't like (never liked) about building software w/jenkins
 2. self hosted clevertools, i.e., clevertools uses clevertools
 3. automatically create rough draft release notes?
 4. if cleverbuild and no diff then run cleverscript?
+5. cleverbuild/script assumes "origin".. needs fixing?
