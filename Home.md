@@ -82,7 +82,8 @@ things I didn't like (never liked) about building software w/jenkins
 1. branches, e.g., "cleverbuild hotfix1"
 2. <strike>self hosted clevertools, i.e., clevertools uses clevertools</strike>
 3. <strike>automatically create rough draft release notes?</strike>
-4. if cleverbuild and no diff then run cleverscript?
+4. <strike>if cleverbuild and no diff then run cleverscript?</strike> bad idea
 5. cleverbuild/script assumes "origin".. needs fixing?
 6. prune /tmp folders
 7. don't run "git fetch" ?!?
+8. <strike>cleverscript --cleverbuild_number zzz</strike>
