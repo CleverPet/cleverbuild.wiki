@@ -85,3 +85,4 @@ things I didn't like (never liked) about building software w/jenkins
 6. prune /tmp folders
 7. don't run "git fetch" ?!?
 8. <strike>cleverscript --cleverbuild_number zzz</strike>
+9. pass args to .cleverbuild and/or .cleverscripts
