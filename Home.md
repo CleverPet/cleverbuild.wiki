@@ -32,14 +32,14 @@ sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
 there are two (2) main clevertools actions/concepts:
 
 1. cleverbuild (runs .cleverbuild script)
-2. cleverrun (runs .cleverscript scripts)
+2. cleverscript (runs .cleverscript scripts)
 
-/usr/bin/cleverbuild:
+/usr/local/bin/cleverbuild:
 
 1. runs the project's .cleverbuild script in a isolated sandbox, with the next optomistic monotonically increasing cleverbuild number, to try to build a new build and
 2. if success then tags git repo with the cleverbuild number
 
-/usr/bin/cleverrun:
+/usr/local/bin/cleverscript:
 
 1. runs a project .cleverscript script in a isolated sandbox against existing cleverbuild tag and
 2. there is no 2
