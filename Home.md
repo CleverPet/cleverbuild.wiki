@@ -46,7 +46,7 @@ there are two (2) main clevertools actions/concepts:
 
 running cleverbuild creates a new git tag; running cleverscripts do not
 
-there is only one (1) .cleverbuild script; there may be zero or more .cleverscripts (as many as u need to do whatever u need that makes sense for your project)
+there is only one (1) .cleverbuild script; there may be zero or more .cleverscripts (as many as u need to do whatever u need to do that makes sense for your project)
 
 be conservative when running cleverbuild (because it creates new git tags); be liberal when running .cleverscript scripts (because they do not create new git tags)
 
