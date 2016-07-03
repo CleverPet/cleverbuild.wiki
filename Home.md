@@ -20,7 +20,7 @@ sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
 
 # Concept
 
-1. helper scripts to help you build and deploy your projects (whatever that means!)
+1. helper scripts to help you run your build and deploy scripts in clean/reproducible sandboxes
 2. a monotonically increasing cleverbuild number (CLEVERBUILD_NUMBER environment variable, increases on successful builds), persisted in the target git project as a git tag, e.g., "cleverbuild-5"
 3. a single per-project non-idempotent ".cleverbuild" script (optional) that results in new git tags to help you build (and manage) your project
 4. multiple per-project idempotent ".cleverscript" scripts (optional) that do "interesting things" to help you deploy (and manage) your projects
