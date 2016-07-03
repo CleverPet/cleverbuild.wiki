@@ -36,7 +36,7 @@ there are two (2) main clevertools actions/concepts:
 
 /usr/local/bin/cleverbuild:
 
-1. runs the project's .cleverbuild script in a isolated sandbox, with the next optomistic monotonically increasing cleverbuild number, to try to build a new build and
+1. runs the project's .cleverbuild script in a isolated sandbox, with the next optimistic monotonically increasing cleverbuild number (or an explicit previous build number), to try to build a new build and
 2. if success then tags git repo with the cleverbuild number
 
 /usr/local/bin/cleverscript:
