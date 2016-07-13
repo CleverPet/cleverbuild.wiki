@@ -1,10 +1,10 @@
-# clevertools
+# cleverbuild
 
-Welcome to the clevertools wiki!
+Welcome to the cleverbuild wiki!
 
-clevertools is a *public* github project!!
+cleverbuild is a *public* github project!!
 
-clevertools is a set of helper scripts that (hopefully!) helps you build and deploy your projects!!
+cleverbuild is a set of helper scripts that (hopefully!) helps you build and deploy your projects!!
 
 1. encourage many small builds/deploys (vs few large builds/deploys)
 2. make it as painless and hassle-free as possible to do builds/deploys
@@ -15,7 +15,7 @@ clevertools is a set of helper scripts that (hopefully!) helps you build and dep
 linux and mac:
 
 <pre>
-sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
+sudo pip install https://github.com/CleverPet/cleverbuild/archive/master.zip
 </pre>
 
 # Concept
@@ -29,7 +29,7 @@ sudo pip install https://github.com/CleverPet/clevertools/archive/master.zip
 
 # Overview
 
-there are two (2) main clevertools actions/concepts:
+there are two (2) main cleverbuild actions/concepts:
 
 1. cleverbuild (runs .cleverbuild script)
 2. cleverscript (runs .cleverscript scripts)
@@ -52,7 +52,7 @@ be conservative when running cleverbuild (because it creates new git tags); be l
 
 # Tips
 
-clevertools scripts should be "fail fast", e.g., for bash scripts use
+cleverbuild scripts should be "fail fast", e.g., for bash scripts use
 
 <pre>
 #!/bin/sh -e
