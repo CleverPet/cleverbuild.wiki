@@ -82,6 +82,7 @@ things I didn't like (never liked) about building software w/jenkins
 3. <strike>automatically create rough draft release notes?</strike>
 4. <strike>if cleverbuild and no diff then run cleverscript?</strike> bad idea
 5. cleverbuild/script assumes "origin".. needs fixing?
+5a. might use something like this: "git config --get branch.master.remote" -> github
 6. prune /tmp folders
 7. <strike>don't run "git fetch" ?!?</strike> cleverbuild runs git fetch (rationale: because it also pushes git tags.. i.e., it already modifies the local git dir so a fetch isn't anything new).. cleverscript does not run git fetch.. rationale: it doesn't modify the local git dir in anyway whatsoever.. its supposed to be idempotent
 8. <strike>cleverscript --cleverbuild_number zzz</strike>
