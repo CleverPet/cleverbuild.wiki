@@ -15,7 +15,7 @@ cleverbuild is a set of helper scripts that (hopefully!) helps you build and dep
 linux and mac:
 
 <pre>
-sudo pip install https://github.com/CleverPet/cleverbuild/archive/master.zip
+pip install https://github.com/CleverPet/cleverbuild/archive/master.zip
 </pre>
 
 # Concept
