@@ -87,3 +87,4 @@ things I didn't like (never liked) about building software w/jenkins
 7. <strike>don't run "git fetch" ?!?</strike> cleverbuild runs git fetch (rationale: because it also pushes git tags.. i.e., it already modifies the local git dir so a fetch isn't anything new).. cleverscript does not run git fetch.. rationale: it doesn't modify the local git dir in anyway whatsoever.. its supposed to be idempotent
 8. <strike>cleverscript --cleverbuild_number zzz</strike>
 9. pass args to .cleverbuild and/or .cleverscripts
+10. http://stackoverflow.com/questions/33004708/osx-el-capitan-sudo-pip-install-oserror-errno-1-operation-not-permitted/33463702#33463702
