@@ -18,6 +18,8 @@ linux and mac:
 pip install https://github.com/CleverPet/cleverbuild/archive/master.zip
 </pre>
 
+u really do not wanna do "sudo pip install" here
+
 # Concept
 
 1. helper scripts to help you run your build and deploy scripts in clean/reproducible sandboxes
