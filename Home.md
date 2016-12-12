@@ -79,7 +79,7 @@ things I didn't like (never liked) about building software w/jenkins
 
 # TODO
 
-1. branches, e.g., "cleverbuild hotfix1"
+1. <strike>branches, e.g., "cleverbuild hotfix1"</strike> TODO: scrub branch-name
 2. <strike>self hosted clevertools, i.e., clevertools uses clevertools</strike>
 3. <strike>automatically create rough draft release notes?</strike>
 4. <strike>if cleverbuild and no diff then run cleverscript?</strike> bad idea
