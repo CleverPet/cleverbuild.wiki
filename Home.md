@@ -6,9 +6,9 @@ cleverbuild is a *public* github project!!
 
 cleverbuild is a set of helper scripts that (hopefully!) helps you build and deploy your projects!!
 
-1. encourage many small builds/deploys (vs few large builds/deploys)
-2. make it as painless and hassle-free as possible to do builds/deploys
-3. building and deploying should be fearless and uneventful
+1. encourage many small builds/deploys (vs few large builds/deploys) by..
+2. .. making it as painless and hassle-free as possible to do builds/deploys
+3. building and deploying should be fearless, painless and uneventful
 
 # Install
 
