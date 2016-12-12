@@ -15,7 +15,7 @@ cleverbuild is a set of helper scripts that (hopefully!) helps you build and dep
 linux and mac:
 
 <pre>
-pip install https://github.com/CleverPet/cleverbuild/archive/master.zip
+pip install https://github.com/CleverPet/cleverbuild/archive/cleverbuild-18.zip
 </pre>
 
 u really do not wanna do "sudo pip install" here.. really.. u don't.. especially on macosx el capitan
