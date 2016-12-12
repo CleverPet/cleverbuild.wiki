@@ -18,7 +18,7 @@ linux and mac:
 pip install https://github.com/CleverPet/cleverbuild/archive/cleverbuild-18.zip
 </pre>
 
-u really do not wanna do "sudo pip install" here.. really.. u don't.. especially on macosx el capitan
+u really do **NOT** wanna do "sudo pip install" here.. really.. u don't.. especially on macosx el capitan
 
 # Concept
 
