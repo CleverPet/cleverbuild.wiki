@@ -40,11 +40,15 @@ there are two (2) main cleverbuild actions/concepts:
 
 1. runs the project's .cleverbuild script in a isolated sandbox, with the next optimistic monotonically increasing cleverbuild number (or an explicit previous cleverbuild number), to try to build a new build and
 2. if success then tags git repo with the cleverbuild number
+3. provides CLEVERBUILD_BRANCH environment variable, e.g., "master"
+4. provides CLEVERBUILD_NUMBER environment variable, e.g., "5"
 
 ## /usr/local/bin/cleverscript
 
 1. runs the project's .cleverbuild script in a isolated sandbox with the most recent cleverbuild number (or an explicit previous cleverbuild number)
 2. runs a project .cleverscript script in the same isolated sandbox
+3. provides CLEVERBUILD_BRANCH environment variable, e.g., "master"
+4. provides CLEVERBUILD_NUMBER environment variable, e.g., "5"
 
 running cleverbuild creates a new git tag; running cleverscripts do not
 
