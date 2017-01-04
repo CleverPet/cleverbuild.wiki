@@ -36,6 +36,19 @@ there are two (2) main cleverbuild actions/concepts:
 1. cleverbuild (runs .cleverbuild script)
 2. cleverscript (runs .cleverscript scripts)
 
+## example use
+
+`cd cleverpet-cloud`
+
+`cleverbuild`
+
+confirm success, there should be a new tag created
+
+`cleverscript .clever-script-deploy-staging`
+
+check developer console --> app engine --> versions,  to confirm its deployed
+
+
 ## /usr/local/bin/cleverbuild
 
 1. runs the project's .cleverbuild script in a isolated sandbox, with the next optimistic monotonically increasing cleverbuild number (or an explicit previous cleverbuild number), to try to build a new build and
