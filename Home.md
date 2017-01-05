@@ -44,7 +44,7 @@ there are two (2) main cleverbuild actions/concepts:
 
 confirm success, there should be a new tag created
 
-`cleverscript .clever-script-deploy-staging`
+`SECRETS_ZIP=~/Downloads/secrets.zip cleverscript .clever-script-deploy-staging`
 
 check developer console --> app engine --> versions,  to confirm its deployed
 
